@@ -8,26 +8,33 @@ public class RegistrazioneTest {
 		Scanner input = new Scanner(System.in);
 		Registrazione r = new Registrazione();
 		
-		System.out.println("Numero canale (1-999): ");
-		r.setCanale(input.nextInt());
-		
-		System.out.println("Anno: ");
-		r.setAnno(input.nextInt());
-		
-		System.out.println("Mese (1-12): ");
-		r.setMese(input.nextInt());
-		
-		System.out.println("Giorno: ");
-		r.setGiorno(input.nextInt());
-		
-		System.out.println("Ora (0-23): ");
-		r.setOra(input.nextInt());
-		
-		System.out.println("Minuto (0-59): ");
-		r.setMinuto(input.nextInt());
-		
-		System.out.println("Durata in minuti: ");
-		r.setDurataMinuti(input.nextInt());
+		do {
+            System.out.println("Canale (1-999): ");
+        } while (!r.setCanale(input.nextInt()));
+
+        do {
+            System.out.println("Anno: ");
+        } while (!r.setAnno(input.nextInt()));
+
+        do {
+            System.out.println("Mese (1-12): ");
+        } while (!r.setMese(input.nextInt()));
+
+        do {
+            System.out.println("Giorno: ");
+        } while (!r.setGiorno(input.nextInt()));
+
+        do {
+            System.out.println("Ora (0-23): ");
+        } while (!r.setOra(input.nextInt()));
+
+        do {
+            System.out.println("Minuto (0-59): ");
+        } while (!r.setMinuto(input.nextInt()));
+
+        do {
+            System.out.println("Durata in minuti: ");
+        } while (!r.setDurataMinuti(input.nextInt()));
 		
 		System.out.println();
 		r.stampa();

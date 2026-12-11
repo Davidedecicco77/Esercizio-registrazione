@@ -9,31 +9,37 @@ public class Registrazione {
 	private int minuto;
 	private int durataMinuti;
 	
-	public void setCanale(int canale) {
+	public boolean setCanale(int canale) {
 		if (canale >= 1 && canale <= 999) {
 			this.canale = canale;
+			return true;
 		} else {
 			System.out.println("Errore: canale deve essere tra 1 e 999");
+			return false;
 		}
 	}
 	
-	public void setAnno(int anno) {
+	public boolean setAnno(int anno) {
 		if (anno >= 2026) {
 			this.anno = anno;
+			return true;
 		} else {
 			System.out.println("Errore: anno non valido");
+			return false;
 		}
 	}
 	
-	public void setMese(int mese) {
+	public boolean setMese(int mese) {
 		if (mese >=1 && mese <= 12) {
 			this.mese = mese;
+			return true;
 		} else {
 			System.out.println("Errore: mese deve essere tra 1 e 12");
+			return false;
 		}
 	}
 	
-	public void setGiorno(int giorno) {
+	public boolean setGiorno(int giorno) {
 		int maxGiorni = 31;
 		if (mese == 4 || mese == 6 || mese == 9 || mese == 11) {
 			maxGiorni = 30;
@@ -46,32 +52,40 @@ public class Registrazione {
 		}
 		if (giorno >= 1 && giorno <= maxGiorni) {
 			this.giorno = giorno;
+			return true;
 		} else {
 			System.out.println("Errore: giorno non valido per questo mese/anno");
+			return false;
 		}
 	}
 	
-	public void setOra(int ora) {
+	public boolean setOra(int ora) {
 		if (ora >= 0 && ora <= 23) {
 			this.ora = ora;
+			return true;
 		} else {
 			System.out.println("Errore: ora deve essere tra 0 e 23");
+			return false;
 		}
 	}
 	
-	public void setMinuto(int minuto) {
+	public boolean setMinuto(int minuto) {
 		if (minuto >= 0 && minuto <= 59) {
 			this.minuto = minuto;
+			return true;
 		} else {
 			System.out.println("Errore: minuto deve essere tra 0 e 59");
+			return false;
 		}
 	}
 	
-	public void setDurataMinuti(int durataMinuti) {
+	public boolean setDurataMinuti(int durataMinuti) {
 		if (durataMinuti >= 0 && durataMinuti <= 720) {
 			this.durataMinuti = durataMinuti;
+			return true;
 		} else {
 			System.out.println("Errore: la durata deve essere tra 0 e 720");
+			return false;
 		}
 	}
 	
