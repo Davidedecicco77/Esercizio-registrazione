@@ -118,8 +118,8 @@ public class Registrazione {
 	
 	public void stampa() {
 		System.out.println("Registrazione pianificata:");
-		System.out.println("Canale: " + canale);
-		System.out.println("Inizio: " + giorno + "/" + mese + "/" + anno + " alle " + ora + ":" + minuto);
-		System.out.println("Durata: " + durataMinuti + " minuti");
+		System.out.println("Canale: " + getCanale());
+		System.out.println("Inizio: " + getGiorno() + "/" + getMese() + "/" + getAnno() + " alle " + getOra() + ":" + getMinuto());
+		System.out.println("Durata: " + getDurataMinuti() + " minuti");
 	}
 }
